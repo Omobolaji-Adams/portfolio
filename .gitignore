@@ -1,0 +1,17 @@
+# Deployment guide (internal use only)
+DEPLOYMENT.md
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*

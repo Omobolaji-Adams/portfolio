@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Omobolaji Adams - Manufacturing & Robotics Engineer | DevOps Engineer. Building CNC-connected digital twins, PLC-synchronized robotic cells, and automated CI/CD pipelines.">
+    <meta name="author" content="Omobolaji Adams">
+    <meta property="og:title" content="Omobolaji Adams - Portfolio">
+    <meta property="og:description" content="Manufacturing & Robotics Engineer | DevOps Engineer">
+    <meta property="og:type" content="website">
+
+    <title>Omobolaji Adams | Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#home" class="logo">OA</a>
+            <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <p class="hero-greeting">Hi, I'm</p>
+                <h1 class="hero-name">Omobolaji Adams</h1>
+                <div class="hero-title">
+                    <span class="typing-text"></span>
+                    <span class="cursor">|</span>
+                </div>
+                <p class="hero-description">
+                    Building CNC-connected digital twins, PLC-synchronized robotic cells, and automated CI/CD pipelines
+                    that improve reliability and production visibility.
+                </p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-background"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        I'm a <strong>Manufacturing & Robotics Engineer</strong> and <strong>DevOps Engineer</strong>
+                        with a unique blend of operational technology (OT) and information technology (IT) expertise.
+                        Currently pursuing my M.Sc. in Manufacturing & Mechanical Engineering Technology at Michigan
+                        Technological University with a perfect 4.0 GPA.
+                    </p>
+                    <p>
+                        My work spans from building real-time IoT pipelines for CNC machines using Azure Digital Twins
+                        and MTConnect protocols, to programming FANUC robotic cells with PLC integration, to automating
+                        CI/CD pipelines with Jenkins and Kubernetes. I'm passionate about bridging the gap between
+                        physical manufacturing systems and digital infrastructure.
+                    </p>
+                    <p>
+                        With certifications in FANUC Robotics and Cloud DevOps, I bring measurable results: <strong>30%
+                            reduction in downtime</strong>, <strong>40% faster fault resolution</strong>, and
+                        <strong>99.99% system uptime</strong> across industrial and cloud environments.
+                    </p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <h3>4.0</h3>
+                        <p>GPA</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>99.99%</h3>
+                        <p>System Uptime</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>5+</h3>
+                        <p>Major Projects</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+
+            <!-- Project Filter -->
+            <div class="project-filter">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="devops">DevOps</button>
+                <button class="filter-btn" data-filter="engineering">Engineering</button>
+            </div>
+
+            <!-- Projects Grid -->
+            <div class="projects-grid">
+
+                <!-- Project 1: Digital Twin -->
+                <article class="project-card" data-category="engineering">
+                    <div class="project-image">
+                        <img src="assets/images/digital-twin-architecture.png" alt="HAAS TL-2 Digital Twin Architecture"
+                            loading="lazy">
+                        <div class="project-overlay">
+                            <span class="project-tag">Engineering</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>HAAS TL-2 Digital Twin</h3>
+                        <p>Real-time IoT pipeline for CNC lathe using Azure Digital Twins and MTConnect/MDC protocols.
+                            Achieved 0.33 Hz update rate with &lt;2s latency and &lt;1% sensor accuracy through
+                            empirical calibration.</p>
+                        <div class="project-tech">
+                            <span>Azure IoT</span>
+                            <span>MTConnect</span>
+                            <span>Python</span>
+                            <span>Real-time Analytics</span>
+                        </div>
+                        <div class="project-metrics">
+                            <div class="metric">
+                                <strong>0.33 Hz</strong>
+                                <span>Update Rate</span>
+                            </div>
+                            <div class="metric">
+                                <strong>&lt;2s</strong>
+                                <span>Latency</span>
+                            </div>
+                            <div class="metric">
+                                <strong>&lt;1%</strong>
+                                <span>Accuracy</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2: Auto-Pipeline-Api -->
+                <article class="project-card" data-category="devops">
+                    <div class="project-image">
+                        <img src="assets/images/cicd-pipeline.png" alt="Jenkins CI/CD Pipeline Automation"
+                            loading="lazy">
+                        <div class="project-overlay">
+                            <span class="project-tag">DevOps</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Auto-Pipeline-Api</h3>
+                        <p>Python automation framework using Jenkins REST API for multi-language deployments (Node.js,
+                            React, Python, Java, Go). Reduced deployment time by 90% and enabled continuous integration
+                            for new and existing projects.</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Jenkins</span>
+                            <span>Docker</span>
+                            <span>Kubernetes</span>
+                        </div>
+                        <div class="project-metrics">
+                            <div class="metric">
+                                <strong>90%</strong>
+                                <span>Time Reduction</span>
+                            </div>
+                            <div class="metric">
+                                <strong>5+</strong>
+                                <span>Languages</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3: Wheelchair Control -->
+                <article class="project-card" data-category="engineering">
+                    <div class="project-image project-carousel">
+                        <div class="carousel-container">
+                            <div class="carousel-slide active">
+                                <img src="assets/images/egg+voicewheelchaiflowchart.png"
+                                    alt="System Architecture Flowchart" loading="lazy">
+                            </div>
+                            <div class="carousel-slide">
+                                <img src="assets/images/wheelchair-system.png" alt="EEG Headband and Robot Components"
+                                    loading="lazy">
+                            </div>
+                        </div>
+                        <div class="carousel-dots">
+                            <span class="dot active" data-slide="0"></span>
+                            <span class="dot" data-slide="1"></span>
+                        </div>
+                        <div class="project-overlay">
+                            <span class="project-tag">Engineering</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Hybrid Wheelchair Control System</h3>
+                        <p>Raspberry Pi-based speech control using Mel spectrograms + CNN, and EEG motion-intent
+                            classifier using Muse 2 headband. Integrated both systems into a hybrid navigation interface
+                            demonstrated on a robot-car prototype.</p>
+                        <div class="project-tech">
+                            <span>TensorFlow</span>
+                            <span>PyTorch</span>
+                            <span>CNNs</span>
+                            <span>Raspberry Pi</span>
+                            <span>EEG</span>
+                        </div>
+                        <div class="project-metrics">
+                            <div class="metric">
+                                <strong>98.31%</strong>
+                                <span>Speech Accuracy</span>
+                            </div>
+                            <div class="metric">
+                                <strong>85.79%</strong>
+                                <span>EEG Accuracy</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 4: Cloud Infrastructure -->
+                <article class="project-card" data-category="devops">
+                    <div class="project-image">
+                        <img src="assets/images/cloud-infrastructure.png" alt="Cloud Infrastructure Monitoring"
+                            loading="lazy">
+                        <div class="project-overlay">
+                            <span class="project-tag">DevOps</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Cloud Infrastructure & Observability</h3>
+                        <p>Built high-availability messaging clusters (Redis, Kafka) with 99.99% uptime for real-time
+                            monitoring systems. Deployed Grafana-Loki observability stack, reducing
+                            mean-time-to-resolution by 40%.</p>
+                        <div class="project-tech">
+                            <span>Docker</span>
+                            <span>Kubernetes</span>
+                            <span>Grafana</span>
+                            <span>Loki</span>
+                            <span>Terraform</span>
+                            <span>AWS</span>
+                        </div>
+                        <div class="project-metrics">
+                            <div class="metric">
+                                <strong>99.99%</strong>
+                                <span>Uptime</span>
+                            </div>
+                            <div class="metric">
+                                <strong>40%</strong>
+                                <span>Faster MTTR</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 5: Adaptive Gripper -->
+                <article class="project-card" data-category="engineering">
+                    <div class="project-image">
+                        <video autoplay loop muted playsinline poster="assets/images/adaptive-gripper.jpeg">
+                            <source src="assets/images/gripperflowdesigntoopersationnew.m4v" type="video/mp4">
+                            <!-- Fallback image if video doesn't load -->
+                            <img src="assets/images/adaptive-gripper.jpeg"
+                                alt="Height-Adaptive Pneumatic Gripper on FANUC LR-Mate 200iC">
+                        </video>
+                        <div class="project-overlay">
+                            <span class="project-tag">Engineering</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Height-Adaptive Pneumatic Gripper</h3>
+                        <p>Designed adaptive gripper with tri-action pneumatic EOAT for variable-height parts.
+                            Programmed FANUC LR-Mate 200iC robot motions synchronized with PLC digital I/O for safe
+                            sequencing.</p>
+                        <div class="project-tech">
+                            <span>FANUC Robotics</span>
+                            <span>Pneumatics</span>
+                            <span>PLC Integration</span>
+                            <span>R-30iB</span>
+                        </div>
+                        <div class="project-metrics">
+                            <div class="metric">
+                                <strong>1.7 kg</strong>
+                                <span>EOAT Mass</span>
+                            </div>
+                            <div class="metric">
+                                <strong>10+</strong>
+                                <span>Successful Cycles</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+
+                <div class="skill-category">
+                    <h3>Robotics & Automation</h3>
+                    <div class="skill-tags">
+                        <span>FANUC LR-Mate 200iC</span>
+                        <span>ROBOGUIDE</span>
+                        <span>Siemens S7-1200/1500</span>
+                        <span>Allen-Bradley</span>
+                        <span>TIA Portal</span>
+                        <span>Studio 5000</span>
+                        <span>Ladder Logic</span>
+                        <span>Pneumatics</span>
+                        <span>Ignition HMI</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Simulation & Digital Twins</h3>
+                    <div class="skill-tags">
+                        <span>MTConnect</span>
+                        <span>Azure Digital Twins</span>
+                        <span>NVIDIA Omniverse</span>
+                        <span>Unity</span>
+                        <span>AnyLogic</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Machine Learning</h3>
+                    <div class="skill-tags">
+                        <span>TensorFlow</span>
+                        <span>PyTorch</span>
+                        <span>CNNs</span>
+                        <span>OpenCV</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>CAD & Mechanical</h3>
+                    <div class="skill-tags">
+                        <span>Fusion 360</span>
+                        <span>SolidWorks</span>
+                        <span>Arduino</span>
+                        <span>Raspberry Pi</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Programming</h3>
+                    <div class="skill-tags">
+                        <span>Python</span>
+                        <span>MATLAB/Simulink</span>
+                        <span>C#</span>
+                        <span>SQL</span>
+                        <span>R</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Cloud & DevOps</h3>
+                    <div class="skill-tags">
+                        <span>Docker</span>
+                        <span>Kubernetes</span>
+                        <span>Jenkins</span>
+                        <span>Grafana</span>
+                        <span>Loki</span>
+                        <span>Terraform</span>
+                        <span>AWS</span>
+                        <span>Azure</span>
+                        <span>GCP</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title">Professional Experience</h2>
+            <div class="timeline">
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Aug 2025 - Present</span>
+                        <h3>Graduate Researcher</h3>
+                        <h4>Michigan Technological University</h4>
+                        <ul>
+                            <li>Built real-time IoT pipeline for HAAS TL-2 CNC lathe using Azure Digital Twins and
+                                MTConnect/MDC protocols</li>
+                            <li>Reverse-engineered proprietary machine protocols to extract critical manufacturing
+                                metrics for predictive maintenance</li>
+                            <li>Developed automated sensor calibration framework reducing integration time by 90%</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Aug 2024 - Aug 2025</span>
+                        <h3>DevOps Engineer</h3>
+                        <h4>Atmost Technologies</h4>
+                        <ul>
+                            <li>Automated IIoT/edge analytics pipelines using Docker/Kubernetes, cutting manual setup
+                                time by 90%</li>
+                            <li>Built high-availability messaging clusters (Redis, Kafka) with 99.99% uptime</li>
+                            <li>Built Python automation framework using Jenkins REST API for multi-language deployments
+                            </li>
+                            <li>Deployed Grafana-Loki observability stack, reducing MTTR by 40%</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Mar 2022 - Aug 2025</span>
+                        <h3>DevOps Engineer</h3>
+                        <h4>Kaiglo</h4>
+                        <ul>
+                            <li>Designed CI/CD pipelines with SonarQube gating, reducing deployment errors by 25%</li>
+                            <li>Optimized real-time data pipelines via Terraform-managed AWS infrastructure, reducing
+                                latency by 40%</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <p class="contact-description">
+                    I'm always open to discussing new opportunities, collaborations, or just connecting with fellow
+                    engineers and developers. Feel free to reach out!
+                </p>
+                <div class="contact-links">
+                    <a href="mailto:obadams@mtu.edu" class="contact-link">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                            </path>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                        <span>obadams@mtu.edu</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/adams-omobolaji/" target="_blank" rel="noopener noreferrer"
+                        class="contact-link">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                            </path>
+                            <rect x="2" y="9" width="4" height="12"></rect>
+                            <circle cx="4" cy="4" r="2"></circle>
+                        </svg>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="tel:+19062315346" class="contact-link">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                            </path>
+                        </svg>
+                        <span>(906) 231-5346</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Omobolaji Adams. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
