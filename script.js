@@ -41,10 +41,11 @@ document.addEventListener('click', (e) => {
 // ==========================================
 const typingText = document.querySelector('.typing-text');
 const titles = [
-    'Manufacturing & Robotics Engineer',
-    'DevOps Engineer',
+    'Manufacturing & Systems Engineer',
+    'Robotics & Automation Engineer',
+    'Data Engineer',
     'Digital Twin Developer',
-    'Automation Specialist'
+    'DevOps Engineer'
 ];
 
 let titleIndex = 0;
